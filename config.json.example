@@ -1,0 +1,10 @@
+{
+  "hosts": [
+    {
+      "nombre": "nombre_descriptivo",
+      "ip": "192.168.1.100",
+      "usuario": "tu_usuario",
+      "key_path": "/ruta/a/tu/clave/id_ed25519"
+    }
+  ]
+}
