@@ -11,8 +11,8 @@ Aplicación de consola para auditar el nivel de hardening de equipos Linux remot
 ## Instalación
 
 ```bash
-git clone https://github.com/manulg48/tfg-linux-hardening.git
-cd tfg-linux-hardening
+git clone https://github.com/manulg48/VulnCheck-Linux.git
+cd VulnCheck-Linux
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
