@@ -1,0 +1,38 @@
+
+[ Lynis 3.0.9 ]
+
+[+] Initializing program
+------------------------------------
+[2C- Detecting OS... [41C [ DONE ]
+
+  ---------------------------------------------------
+  Program version:           3.0.9
+  Operating system name:     Ubuntu
+  Operating system version:  24.04
+  Kernel version:            6.14.0
+  Hardware platform:         x86_64
+  Hostname:                  host-pruebas-minimo
+  ---------------------------------------------------
+
+================================================================================
+
+  -[ Lynis 3.0.9 Results ]-
+
+  Warnings (1):
+  ----------------------------
+  ! Found one or more vulnerable packages. [PKGS-7392]
+      https://cisofy.com/lynis/controls/PKGS-7392/
+
+  Suggestions (1):
+  ----------------------------
+  * Install fail2ban to automatically ban hosts that commit multiple authentication errors. [DEB-0880]
+      https://cisofy.com/lynis/controls/DEB-0880/
+
+================================================================================
+
+  Lynis security scan details:
+
+  Hardening index : 50 [##########          ]
+  Tests performed : 100
+
+================================================================================

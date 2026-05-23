@@ -1,0 +1,13 @@
+[31m esto no es un log Lynis [0m
+línea sin formato esperado
+[2C esto parece un código de cursor pero no es un test
+[+] Sección sin línea separadora siguiente
+- Algo que parece un test pero le falta el corchete final
+- Otro [INCOMPLETO
+basura aleatoria *** ! [BAD-FORMAT
+   - Detecting OS... [41C [ DONE ]
+[ Lynis sin número de versión ]
+Hardening index : no_es_numero
+Tests performed :
+\x1b[31m\x1b[1m residuo ANSI con caracteres extraños \x1b[0m
+================================================================================
